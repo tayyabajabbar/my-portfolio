@@ -1,0 +1,412 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+.navbar{
+    height:100px;
+
+    width:100%;
+    background-color: rgb(31, 24, 24);
+    color:#fff;
+     display: flex;
+    align-items: center;
+}
+.nav-left{
+    display: flex;
+  
+    align-items: center;
+    margin-left:30px;
+}
+.nav-left:hover{
+    /* text-decoration-color: underline #4fd1c5; */
+
+    text-decoration: underline #4fd1c5;
+}
+
+.logo{
+    height:50px;
+    width:50px;
+    background-image: url("1st\ image.svg");
+    background-size: cover;
+    margin-right:15px;
+}
+.nav-right{
+    display: flex;
+    align-items: center;
+    margin-left: 200px;
+   
+    color:#fff;
+
+}
+
+.right-one:hover{
+    /* text-decoration-color: underline #4fd1c5; */
+
+    text-decoration: underline #4fd1c5;
+}
+
+.right-two:hover{
+    /* text-decoration-color: underline #4fd1c5; */
+
+    text-decoration: underline #4fd1c5;
+}
+
+.right-three:hover{
+    /* text-decoration-color: underline #4fd1c5; */
+
+    text-decoration: underline #4fd1c5;
+}
+.right-four:hover{
+    /* text-decoration-color: underline #4fd1c5; */
+
+    text-decoration: underline #4fd1c5;
+}
+.right-five:hover{
+    /* text-decoration-color: underline #4fd1c5; */
+
+    text-decoration: underline #4fd1c5;
+}
+.right-one {
+
+    margin-right: 25px;
+    display: flex;
+    align-items: center;
+}
+
+.home-icon{
+       height:30px;
+    width:30px;
+    background-image: url("home\ icon.svg");
+    background-size: cover;
+    margin-right:15px;
+}
+
+.right-two {
+    margin-right: 25px;
+    display: flex;
+    align-items: center;
+}
+
+.about-icon{
+   height:30px;
+    width:30px;
+    background-image: url("about\ icon.svg");
+    background-size: cover;
+    margin-right:15px;
+}
+
+.right-three {
+    margin-right: 25px;
+    display: flex;
+    align-items: center;
+}
+.project-icon{
+   height:30px;
+    width:30px;
+    background-image: url("project\ icon.svg");
+    background-size: cover;
+    margin-right:15px;
+}
+
+.right-four {
+    margin-right: 25px;
+    display: flex;
+    align-items: center;
+}
+.contact-icon{
+   height:30px;
+    width:30px;
+    background-image: url("conatct\ icon.svg");
+    background-size: cover;
+    margin-right:15px;
+}
+
+.right-five {
+    margin-right: 25px;
+    display: flex;
+    align-items: center;
+}
+.resume-icon{
+   height:30px;
+    width:30px;
+    background-image: url("resume\ icon.svg");
+    background-size: cover;
+    margin-right:15px;
+}
+.hero-sec{
+    height:400px;
+    width:100%;
+    background-color: black;
+    color:#fff;
+    display: flex;
+    justify-content: center;
+}
+.left-sec{
+    height:400px;
+    width:50%;
+    background-color: black;
+    color:white;
+    /* display: flex; */
+    margin-top:0px;
+    justify-content: center;
+    align-items: center;
+}
+
+.green{
+    color:#4fd1c5;
+      font-size: 28px;
+    font-weight: 900;
+}
+#element{
+    color:#4fd1c5;
+      font-size: 32px;
+    font-weight: 900;
+}
+.left-content{
+    padding-left:120px ;
+    padding-top: 120px;
+    line-height: 40px;
+
+}
+.right-sec{
+    height:400px;
+    width:50%;
+    background-color:black;
+
+    /* display: flex; */
+    margin-top:0px;
+    justify-content: center;
+    align-items: center;
+   
+}
+.right-img{
+      /* display: flex;
+    margin-top:0px;
+    justify-content: center;
+    align-items: center; */
+   
+    height:400px;
+    width:400px;
+
+ background-image: url("image\ 1.webp");
+    background-size: cover;
+    
+  margin-left: 60px;
+  /* margin-bottom: 40px; */
+}
+
+.more-sec{
+    height:600px;
+    width:100%;
+    background-color: black;
+    color:#fff;
+    color: #fff;
+    display:flex;
+  
+ 
+   
+   
+}
+
+.more-left{
+   
+    width:50%;
+    /* padding-left: 120px;
+    padding-top:120px ;
+    line-height: 30px; */
+  
+   
+}
+/* srf y wala box */
+.more-content{
+  padding-left: 120px;
+    padding-top:120px ;
+    line-height: 30px;
+  
+}
+.purple{
+    color: rgb(218, 75, 218);
+    font-size: 25px;
+    font-weight: 900;
+}
+.more-btn{
+    display: flex;
+   /* justify-content: center; */
+align-items: center;
+margin-left: 110px;
+margin-top: 30px;
+gap:10px;
+
+
+
+}
+button{
+    margin-left: 10px;
+    height:30px;
+    width:120px;
+  
+    
+     background-color: #4fd1c5;
+    color: black;
+}
+.more-text{
+    margin-top: 25px;
+    padding-left:120px ;
+    line-height: 30px;
+}
+
+
+
+.img1{
+    height:50px;
+    width:60px;
+    border:2px solid #4fd1c5;
+    border-radius: 50%;
+     margin-right: 25px;
+    
+
+}
+
+.img1 i{
+/* height:50px;
+width: 60px; */
+    font-size: 50px;
+    color: white;
+
+}
+.img2{
+    height:50px;
+    width:60px;
+    border:2px solid #4fd1c5;
+    border-radius: 50%;
+     margin-right: 25px;
+    
+
+}
+
+.img2 i {
+/* height:50px;
+width: 60px; */
+    font-size: 50px;
+    color: white;
+
+}
+.img3{
+    height:50px;
+    width:60px;
+    border:2px solid #4fd1c5;
+    border-radius: 50%;
+     margin-right: 25px;
+    
+
+
+}
+.img3 i {
+/* height:50px;
+width: 60px; */
+    font-size: 50px;
+    color: white;
+
+}
+
+.img4{
+    height:50px;
+    width:60px;
+    border:2px solid #4fd1c5;
+    border-radius: 50%;
+     margin-right: 25px;
+    
+
+
+}
+.img4 i {
+/* height:50px;
+width: 60px; */
+    font-size: 50px;
+    color: white;
+
+}
+
+
+
+
+
+
+
+
+
+
+.last-btn{
+display:flex;
+
+align-items: center;
+background-color: black;
+margin-top: 50px;
+padding-left: 120px;
+margin-bottom:50px ;
+
+}
+.more-right{
+    height:600px;
+    width:50%;
+    /* background-color: yellow; */
+   display: flex;
+    justify-content: center;
+}
+.more-img{
+    height: 200px;
+    width: 200px;
+ background-image: url("hacker.f711f577.svg");
+    background-size: cover;
+    /* margin-left: 80px; */
+    margin-top: 120px;
+ 
+}
+/* .right-btn{
+   
+   width: 60px;
+   height: 70px;
+   color:#fff;
+   background-color: #4fd1c5;
+   border: 2px solid #4fd1c5;
+     margin-top: 120px;
+   border-radius: 50%;
+   display: flex;
+   
+   align-items: center;
+} */
+/* body.light-mode {
+  background-color: white !important;
+  color: black !important;
+}
+
+/* Page ke baki text aur links ka color handle karne ke liye */
+/* body.light-mode h1, 
+body.light-mode h2, 
+body.light-mode p, 
+body.light-mode a {
+  color: #222222 !important;
+} */ 
+.foot1{
+    height: 70px;
+    width:100%;
+    background-color: #4fd1c5;
+    color:#fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.f-address{
+    color:#fff;
+    font-size: 28px;
+    
+}
+.f-elem{
+   display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.foot1:hover{
+   text-decoration: underline rgb(152, 6, 6);
+} 
