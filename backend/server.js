@@ -45,6 +45,15 @@ app.post("/contact",async(req,res)=>{
     return res.status(201).json({success:true,message:"message has been sent"});
 });
 const PORT=process.env.PORT||5000
-app.listen(PORT,()=>{
+
+// apna comouter pr hclana k lya 
+if(require.main===module){
+  
+  app.listen(PORT,()=>{
   console.log(`Server is running on http://localhost:${PORT}`);
 })
+}
+
+// vercel k lya 
+module.exports=app;
+
